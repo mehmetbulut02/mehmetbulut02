@@ -1,0 +1,29 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#1E2939" />
+      <stop offset="100%" stop-color="#1C398E" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1000" height="200" rx="16" fill="url(#bg)" />
+  <rect width="1000" height="200" rx="16" fill="url(#grid)" />
+
+  
+  <circle cx="36" cy="30" r="5" fill="#EF4444" fill-opacity="0.8" />
+  <circle cx="54" cy="30" r="5" fill="#F59E0B" fill-opacity="0.8" />
+  <circle cx="72" cy="30" r="5" fill="#10B981" fill-opacity="0.8" />
+  <text x="92" y="34" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">mehmet@sys:~$ ./profile.sh</text>
+
+  
+  <text x="500" y="102" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="1">Mehmet Bulut</text>
+  <text x="500" y="140" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Computer Engineer  •  System &amp; Network  •  Data &amp; AI</text>
+
+  
+  <rect x="420" y="160" width="160" height="3" rx="1.5" fill="#3B82F6" />
+</svg>
