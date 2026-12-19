@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2939,100:1C398E&height=170&section=header&text=Mehmet%20Bulut&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineer%20%E2%80%A2%20System%20%26%20Network%20%E2%80%A2%20Data%20%26%20AI&descAlignY=65&descSize=16" width="100%" />
+<img src="./banner.svg" width="100%" alt="Mehmet Bulut" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mehmet-bulut-64a3a62b9">
